@@ -1,5 +1,7 @@
 # YT Lecture RAG
 
+**Live demo:** https://yt-lecture-rag.vercel.app · **Eval:** hit@5 95%, MRR 0.77, refusal 100% ([details](#evaluation))
+
 Ask a DSA question in Hinglish or English and jump straight to the second of the
 lecture where it is explained. Timestamp-level retrieval over 126 YouTube DSA
 lectures (~68 hours, 2933 chunks), with an optional grounded answer that refuses
